@@ -1,18 +1,16 @@
+import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
+import { NavigationContainer } from '@react-navigation/native';
 import * as React from 'react';
 import { StyleSheet } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
-import { NavigationContainer } from '@react-navigation/native';
-import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { Provider as PaperProvider } from 'react-native-paper';
-import Save from './src/screens/SaveScreen';
 import Home from './src/screens/Home';
-import { MaterialCommunityIcons } from '@expo/vector-icons';
+import Save from './src/screens/SaveScreen';
 
 const Tab = createBottomTabNavigator();
 
 function App() {
   return (
-    <PaperProvider>
       <SafeAreaProvider>
         <SafeAreaView style={styles.safeArea} edges={['top', 'bottom']}>
           <NavigationContainer>
@@ -64,7 +62,6 @@ function App() {
           </NavigationContainer>
         </SafeAreaView>
       </SafeAreaProvider>
-    </PaperProvider>
   );
 }
 
