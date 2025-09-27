@@ -4,7 +4,7 @@ import { Animated, Dimensions, Image, StyleSheet, TouchableOpacity, View } from 
 import { Outfit } from '../data/data';
 import colors from '../styles/colors';
 
-interface CollectionCardProps {
+interface CollectionCardProps { 
   item: Outfit;
 }
 
